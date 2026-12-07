@@ -1,4 +1,5 @@
-//WID(18/9/2026)(Sarthak Mittal(DegamieSign))#Impl.1.1
+//WID(7/12/2026)(Sarthak Mittal(DegamieSign))(Update#bychatmessage)
+
 package com.kafka.Carofly.service;
 
 import com.kafka.Carofly.dto.ChatMessage;
@@ -12,6 +13,15 @@ import java.util.concurrent.CompletableFuture;
 @Service
 public class ChatClientService {
   public   ChatMessage chatMessage;
+    void updatebymessage(ChatMessage chatMessage){
+        getbychatmessage(chatMessage)+setchatmessage(chatMessage)+1;
+    }
+
+    private void getbychatmessage(ChatMessage chatMessage) {
+    }
+
+
+
     void setchatmessage(ChatMessage chatMessage){
         this.chatMessage=chatMessage;
     }
