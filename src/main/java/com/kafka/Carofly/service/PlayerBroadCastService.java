@@ -1,4 +1,4 @@
-//WID(27/11/2026)(Sarthak Mittal(Degamiesign)(PlayerBroadCastService)(Updating#PlayerMoves)#1
+//WID(8/12/2026)(Sarthak Mittal(Degamiesign)(PlayerBroadCastService)(Scaling#PlayerMoves)#1
 package com.kafka.Carofly.service;
 
 import com.kafka.Carofly.config.JwtUtil;
@@ -19,6 +19,10 @@ import java.util.stream.Stream;
 @Service
 public class PlayerBroadCastService {
     JwtUtil jwtUtil;
+    void scalebyplayermoves(int playermoves){
+        playermoves*=1;
+    }
+
     void existsbyplayermoves(int playermoves){
         if(playermoves!=0)getplayermoves(playermoves);
         else getplayermoves(0);
