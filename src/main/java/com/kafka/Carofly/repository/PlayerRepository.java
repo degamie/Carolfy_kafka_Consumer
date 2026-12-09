@@ -1,4 +1,4 @@
-//WID(02/12/2026)(Sarthak Mittal)(DegamieSign)(Finding#playercount)
+//WID(09/12/2026)(Sarthak Mittal)(DegamieSign)(Finding#playercount)
 package com.kafka.Carofly.repository;
 
 import com.kafka.Carofly.dto.PlayerConsumerdto;
@@ -10,6 +10,7 @@ import java.util.List;
 
 @Repository
 public interface PlayerRepository extends JpaRepository<String, PlayerConsumerdto>{
+    List<Integer>savebyplayerpos(Integer playerpos);
     List<Integer>finabyplayerpos(Integer playerpos);
     List<Integer>existsbyplayerscore(int playerscore);
     List<Integer>updatebyplayerscore(int playerscore);
